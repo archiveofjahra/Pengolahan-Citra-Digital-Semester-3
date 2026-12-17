@@ -277,22 +277,15 @@ section h2 {
   font-size: 18px;
 }
 
-/* Tampilan dokumen, spreadsheet, dan video Google Drive - responsif */
+/* Semua embed (PDF, dokumen/teks, spreadsheet, video Drive) memanjang 16:9 */
 iframe.doc-frame,
+iframe.doc-frame-pdf,
 iframe.doc-frame-sheet,
 iframe.drive-video-frame {
   width: 100%;
   max-width: 900px;
-  height: 500px;
-  border: none;
-  border-radius: 10px;
-  background-color: var(--pastel-blue);
-}
-
-iframe.doc-frame-pdf {
-  width: 100%;
-  max-width: 600px;
-  height: 800px;
+  aspect-ratio: 16 / 9;
+  height: auto;
   border: none;
   border-radius: 10px;
   background-color: var(--pastel-blue);
