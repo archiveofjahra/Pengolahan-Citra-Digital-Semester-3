@@ -259,7 +259,14 @@ main {
 
 .project-layout-v2 {
   max-width: 1080px;
-  gap: 28px;
+  gap: 24px;
+}
+
+.page-main-title {
+  margin: 0 0 2px;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--bg-dark);
 }
 
 .project-main section {
