@@ -7,8 +7,8 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="assets/Logo_UnivLampung.png" />
 </head>
-<body>
-  <header>
+<body class="page-project">
+  <header class="project-header">
     <div class="left-header">
       <img src="assets/Logo_UnivLampung.png" class="logo" alt="Logo Unila" />
       <span class="judul">Pengolahan Citra Digital</span>
@@ -16,14 +16,15 @@
     <nav class="navbar">
       <a href="index.html">Home</a>
       <a href="profile.html">Profile</a>
-      <a href="project.html">Project</a>
+      <a href="project.html" class="active">Project</a>
     </nav>
   </header>
 
-  <main class="project-main">
-    <section class="github-section">
-      <h2>UAS Web</h2>
-      <p>Klik tombol di bawah ini untuk langsung membuka hasil web project saya di GitHub Pages:</p>
+  <main class="project-main project-layout-v2">
+    <section class="github-section project-banner">
+      <span class="badge-tag">Portofolio Semester 3</span>
+      <h2>UAS Web &amp; Repositori</h2>
+      <p>Akses langsung aplikasi pemulihan citra yang sudah dideploy serta kode sumbernya di GitHub.</p>
       <div class="github-buttons">
         <a href="https://archiveofjahra.github.io/Pengolahan-Citra-Digital-Semester-3/UAS-PemulihanCitra.html" target="_blank" class="button">
           Buka UAS Web
@@ -34,9 +35,52 @@
       </div>
     </section>
 
-    <section>
-      <h2>TUGAS DAN VIDEO PENJELASAN</h2>
-      <div class="document-container">
+    <section class="himakom-section">
+      <div class="section-head-row">
+        <div>
+          <span class="badge-tag badge-org">HIMAKOM Periode 2026 • Bidang Eksternal</span>
+          <h2>Aktif Mengikuti Kegiatan yang Diselenggarakan HIMAKOM</h2>
+        </div>
+        <div class="github-buttons">
+          <a href="https://docs.google.com/document/d/1tMvpf0fUvUP8PJ3S19ZCKww4qVM5eFs6/edit?usp=sharing&ouid=105995485423981964468&rtpof=true&sd=true" class="button">
+            Buka Kartu Kendali (Drive)
+          </a>
+          <a href="assets/Vidia%20Zahra%20A_Karken_Himakom_2026.docx" download class="button button-outline">
+            Unduh .docx
+          </a>
+        </div>
+      </div>
+
+      <p class="section-note">
+        Rekap keikutsertaan pengurus HIMAKOM (Vidia Zahra Atikah, NPM 2517053019, Ilmu Komputer PSDKU).
+      </p>
+
+      <div class="karken-table-wrap">
+        <table class="karken-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama Kegiatan</th>
+              <th>Tanggal</th>
+              <th>Penyelenggara</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>PL</td><td>11-04-26</td><td>Presidum</td><td>Peserta</td></tr>
+            <tr><td>2</td><td>LKMM-TD</td><td>10-05-26</td><td>Kaderisasi</td><td>Peserta</td></tr>
+            <tr><td>3</td><td>Upgrading</td><td>23-05-26</td><td>Presidium</td><td>Peserta</td></tr>
+            <tr><td>4</td><td>PMK</td><td>06-06-26</td><td>Medinfo</td><td>Peserta</td></tr>
+            <tr><td>5</td><td>SPIA-SPIK</td><td>16-05-26</td><td>Kesekretariatan</td><td>Peserta</td></tr>
+            <tr><td>6</td><td>SR</td><td>13-06-26</td><td>Eksternal</td><td>Panitia</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="archive-section">
+      <h2>ARSIP TUGAS, KUIS, DAN DOKUMENTASI</h2>
+      <div class="document-container archive-grid">
 
         <div class="doc-box">
           <h4>Video Penjelasan UAS PCD</h4>
@@ -48,7 +92,7 @@
           </iframe>
         </div>
 
-       <div class="doc-box">
+        <div class="doc-box">
           <h4>Kuis PCD</h4>
           <iframe
             src="https://drive.google.com/file/d/1e1drbFRQaVp-lQmiLJmIZ651URL9psK3/preview"
@@ -66,7 +110,7 @@
             allowfullscreen>
           </iframe>
         </div>
-        
+
         <div class="doc-box">
           <h4>Tugas 1 Format Citra</h4>
           <iframe
