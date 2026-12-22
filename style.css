@@ -6,6 +6,7 @@
   --pastel-purple: #e2d4f8;
   --pastel-blue: #cde7ff;
   --pastel-matcha: #cfe8d5;
+  --paper: #fcfaf7;
   --text-dark: #2c2536;
   --text-muted: #554c66;
 }
@@ -33,7 +34,7 @@ body {
 
 /* ===== HEADER ===== */
 header {
-  background-color: rgba(255, 255, 255, 0.82);
+  background-color: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(10px);
   display: flex;
   justify-content: space-between;
@@ -91,10 +92,10 @@ main {
 .hero {
   max-width: 640px;
   text-align: center;
-  background-color: rgba(255, 255, 255, 0.72);
+  background-color: var(--paper);
   padding: 32px 24px;
   border-radius: 18px;
-  border: 2px solid rgba(255, 255, 255, 0.9);
+  border: 1.5px dashed #b7a3df;
   box-shadow: 0 10px 24px rgba(58, 46, 77, 0.1);
 }
 
@@ -144,27 +145,15 @@ main {
 
 /* ===== ANIMATIONS ===== */
 @keyframes effectText {
-  from {
-    max-width: 0;
-  }
-  to {
-    max-width: 600px;
-  }
+  from { max-width: 0; }
+  to { max-width: 600px; }
 }
 
 @keyframes changeText {
-  0%, 24% {
-    content: "# CollegeStudent";
-  }
-  25%, 49% {
-    content: "# TechEnthusiast";
-  }
-  50%, 74% {
-    content: "# GraphicDesigner";
-  }
-  75%, 100% {
-    content: "# ComputerScience";
-  }
+  0%, 24% { content: "# CollegeStudent"; }
+  25%, 49% { content: "# TechEnthusiast"; }
+  50%, 74% { content: "# GraphicDesigner"; }
+  75%, 100% { content: "# ComputerScience"; }
 }
 
 .animasi-teks::before {
@@ -187,7 +176,7 @@ main {
   animation: effectText 2.5s ease-out forwards;
 }
 
-/* ========= PROFILE.HTML (TETAP KIRI-KANAN, FOTO DIGEDEIN) ========= */
+/* ========= PROFILE.HTML (SCRAPBOOK FORMAL, FOTO DIGEDEIN) ========= */
 .page-profile {
   min-height: 100vh;
 }
@@ -199,17 +188,18 @@ main {
   align-items: center;
   justify-content: center;
   gap: 24px;
-  padding: 20px 24px;
+  padding: 24px;
   max-width: 1040px;
   width: 100%;
   margin: 0 auto;
 }
 
 .profile-box {
-  background-color: rgba(255, 255, 255, 0.84);
-  padding: 24px 20px;
-  border-radius: 18px;
-  border: 2px solid var(--pastel-blue);
+  position: relative;
+  background-color: var(--paper);
+  padding: 28px 20px 22px;
+  border-radius: 16px;
+  border: 1.5px dashed #9fc5f0;
   box-shadow: 0 8px 20px rgba(58, 46, 77, 0.1);
   width: 340px;
   flex-shrink: 0;
@@ -241,12 +231,13 @@ main {
 }
 
 .profile-bio {
+  position: relative;
   flex: 1;
   max-width: 580px;
-  background-color: rgba(255, 255, 255, 0.86);
+  background-color: var(--paper);
   padding: 24px 26px;
-  border-radius: 18px;
-  border: 2px solid var(--pastel-matcha);
+  border-radius: 16px;
+  border: 1.5px dashed #9bc5a6;
   box-shadow: 0 8px 18px rgba(58, 46, 77, 0.08);
   text-align: left;
 }
@@ -286,16 +277,16 @@ main {
   flex-direction: column;
   align-items: stretch;
   justify-content: flex-start;
-  gap: 14px;
+  gap: 16px;
   max-width: 980px;
   width: 100%;
   margin: 0 auto;
-  padding: 18px 16px;
+  padding: 20px 16px 24px;
 }
 
 .project-layout-v2 {
   max-width: 980px;
-  gap: 14px;
+  gap: 16px;
 }
 
 .page-main-title {
@@ -310,10 +301,21 @@ main {
 }
 
 .project-banner {
-  background: rgba(255, 255, 255, 0.86);
+  position: relative;
+  background: var(--paper);
+  border: 1.5px dashed #b7a3df;
   border-left: 4px solid #8d6fd1;
   border-radius: 14px;
-  padding: 14px 18px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 16px rgba(58, 46, 77, 0.07);
+}
+
+.figma-section {
+  position: relative;
+  background: var(--paper);
+  border: 1.5px dashed #b7a3df;
+  border-radius: 14px;
+  padding: 18px;
   box-shadow: 0 6px 16px rgba(58, 46, 77, 0.07);
 }
 
@@ -333,10 +335,11 @@ main {
 }
 
 .himakom-section {
-  background: rgba(255, 255, 255, 0.84);
-  border: 1.5px solid #c5b3ee;
+  position: relative;
+  background: var(--paper);
+  border: 1.5px dashed #b7a3df;
   border-radius: 14px;
-  padding: 16px 18px;
+  padding: 18px;
   box-shadow: 0 6px 16px rgba(58, 46, 77, 0.07);
 }
 
@@ -400,39 +403,64 @@ section h2 {
   gap: 8px;
 }
 
-/* ===== ARSIP TERPISAH & PASANGAN KANAN-KIRI ===== */
+/* ===== ARSIP TERPISAH, 2 KOLOM & AKSEN SCRAPBOOK ===== */
 .page-project .archive-heading {
-  margin: 0 0 10px;
-  font-size: 16px;
+  display: inline-block;
+  margin: 2px 0 14px;
+  padding: 4px 12px;
+  font-size: 15.5px;
   font-weight: 700;
+  letter-spacing: 0.4px;
   color: var(--bg-dark);
+  background: rgba(255, 255, 255, 0.85);
   border-bottom: none;
-  padding-bottom: 0;
+  border-left: 3px solid var(--bg-dark);
+  border-radius: 0 6px 6px 0;
 }
 
 .page-project .archive-stack {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 20px;
 }
 
 .page-project .archive-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  gap: 18px;
   align-items: stretch;
 }
 
 .page-project .doc-box {
+  position: relative;
   min-width: 0;
-  background: #ffffff;
-  border: 1.5px solid var(--pastel-purple);
+  background: var(--paper);
+  border: 1.5px dashed #b7a3df;
   border-radius: 12px;
-  padding: 12px;
+  padding: 16px 12px 12px;
   box-shadow: 0 4px 12px rgba(58, 46, 77, 0.06);
   display: flex;
   flex-direction: column;
   width: 100%;
+}
+
+/* ===== WASHI TAPE (SELOTIP TIPIS) ===== */
+.page-project .doc-box::before,
+.page-project .project-banner::before,
+.page-project .figma-section::before,
+.page-project .himakom-section::before,
+.profile-box::before,
+.profile-bio::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 22px;
+  width: 64px;
+  height: 15px;
+  border-radius: 3px;
+  background: rgba(255, 214, 231, 0.88);
+  border: 1px dashed rgba(58, 46, 77, 0.22);
+  transform: rotate(-2deg);
 }
 
 .page-project .doc-box h4 {
@@ -453,9 +481,21 @@ section h2 {
   flex: 1;
 }
 
+.page-project .figma-box {
+  padding-top: 14px;
+}
+
+.page-project .figma-frame {
+  width: 100%;
+  height: 460px !important;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--pastel-purple);
+}
+
 /* ======== FOOTER ======== */
 footer {
-  background-color: rgba(255, 255, 255, 0.82);
+  background-color: rgba(255, 255, 255, 0.85);
   color: var(--bg-dark);
   text-align: center;
   padding: 14px 0;
