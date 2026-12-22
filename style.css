@@ -250,8 +250,12 @@ main {
 
 .profile-bio p {
   font-size: 13.5px;
-  line-height: 1.6;
+  line-height: 1.65;
   margin: 0 0 10px;
+  text-align: justify;
+  text-justify: inter-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .profile-bio p:last-child {
